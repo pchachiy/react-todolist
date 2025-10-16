@@ -1,0 +1,9 @@
+.todo_column_heading {
+    display: flex;
+    align-items: center;
+}
+
+.todo_column_icon {
+    width: 30px;
+    margin-right: 5px;
+}
